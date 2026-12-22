@@ -101,4 +101,4 @@ A: 可以，经测试落幕曲1.6.8可正常运行。
 
 ## 许可
 
-MIT License · Copyright (c) 2026 **AXRECovery**
+MITNC License · Copyright (c) 2026 **AXRECovery**
