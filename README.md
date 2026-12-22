@@ -1,5 +1,7 @@
 # 女仆光环兼容 · Maid Halo Compat
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 让 **车万女仆（Touhou Little Maid）** 戴上光环饰品时，像玩家一样正常显示。
 
 > Minecraft **1.20.1** · Forge **47.x** · **仅客户端** · 当前版本 **0.3.1**
